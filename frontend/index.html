@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multivariable Function Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Multivariable Function Analyzer</h1>
+  <input id="func" placeholder="Enter f(x,y)">
+  <button onclick="analyze()">Analyze</button>
+  <button onclick="plot()">Plot</button>
+
+  <pre id="output"></pre>
+  <div class="plots">
+    <img id="surfaceImg" alt="3D Surface Plot">
+    <img id="contourImg" alt="2D Contour Plot">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
